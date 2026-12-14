@@ -93,7 +93,7 @@
             "areaServed": "Worldwide"
         }
     </script>
-    <link rel="stylesheet" href="assets/site.css?v=202612141200">
+    <link rel="stylesheet" href="assets/site.css?v=202612141400">
 </head>
 
 <body id="top">
@@ -284,17 +284,12 @@
                         <ul class="avenue-points">
                             <li>True scale, anchored to the room around you</li>
                             <li>Finishes that switch live, in the headset</li>
-                            <li>Shown in the free AlternateXR app</li>
+                            <li>Pictured: Journey of Leaves by Rock &amp; Soar, in the free AlternateXR app</li>
                         </ul>
                     </div>
                 </article>
             </div>
 
-
-            <p class="avenues-note">
-                Send the files you already have &mdash; no cleanup first. We take them through
-                <b>optimisation, look development and lighting</b> to a build made for the headset.
-            </p>
         </section>
 
         <!-- What we've done: the airport wipe, given its own section so the delivered
@@ -357,6 +352,7 @@
                         <li>Used on site, part-way through construction</li>
                     </ul>
                 </div>
+                <p class="case-more"><a href="/work/airport/">Read the full case study <span aria-hidden="true">&rarr;</span></a></p>
             </div>
         </section>
 
@@ -364,13 +360,33 @@
         <section class="section" id="work">
             <div class="section-header section-header--tight">
                 <div class="section-eyebrow">Case studies</div>
-                <h2 class="section-title">Ten years of shipped work</h2>
+                <h2 class="section-title">Selected work</h2>
                 <p class="lede">Shipped on Apple Vision Pro and HoloLens.</p>
             </div>
 
             <div class="work-grid">
+                <!-- Airport XR -->
+                <a class="work-card" href="/work/airport/">
+                    <div class="work-card-era">2026</div>
+                    <div class="work-card-bg" style="background-image: url('media/airport-after-800.jpg');"></div>
+                    <div class="work-card-content">
+                        <div class="work-card-tags">
+                            <span class="work-tag">Infrastructure</span>
+                            <span class="work-tag">Vision Pro</span>
+                            <span class="work-tag">BIM</span>
+                        </div>
+                        <h3 class="work-card-title">Airport XR</h3>
+                        <p class="work-card-description">
+                            A major European terminal, walkable at full scale from its source BIM.
+                        </p>
+                        <div class="work-card-hover-hint">
+                            <span class="hint-text">Read the case study</span>
+                        </div>
+                    </div>
+                </a>
+
                 <!-- FormaXR -->
-                <div class="work-card project-trigger" data-project="formaxr">
+                <a class="work-card" href="/work/formaxr/">
                     <div class="work-card-era">2024</div>
                     <div class="work-card-bg" style="background-image: url('forma-thumb.jpg');"></div>
                     <div class="work-card-content">
@@ -384,15 +400,15 @@
                             We built it. Step into unbuilt apartments on Apple Vision Pro.
                         </p>
                         <div class="work-card-hover-hint">
-                            <span class="hint-text">View preview</span>
+                            <span class="hint-text">Read the case study</span>
                         </div>
                     </div>
-                </div>
+                </a>
 
                 <!-- YachtXR — held back pending new card art. The current thumbnail puts
                      the yacht on a suburban lawn, which reads against "cinematic" and
-                     "luxury". Restore this block once there's a framed render, and switch
-                     #work .work-grid back to two columns (see site.css).
+                     "luxury". Restore this block once there's a framed render; that makes five
+                     cards, so revisit the #work .work-grid columns in site.css.
                 <div class="work-card project-trigger" data-project="yachtxr">
                     <div class="work-card-era">2025</div>
                     <div class="work-card-bg" style="background-image: url('media/yachtxr-1200.jpg');"></div>
@@ -488,6 +504,54 @@
             </div>
         </section>
 
+        <!-- How a project works -->
+        <section class="section pipeline" id="process">
+            <div class="section-header section-header--tight">
+                <div class="section-eyebrow">How a project works</div>
+                <h2 class="section-title">From your files to a headset</h2>
+                <p class="lede">Four steps, the same for a single piece or a whole building.</p>
+            </div>
+
+            <ol class="pipeline-grid">
+                <li class="stage">
+                    <div class="stage-num">STEP 01</div>
+                    <h3 class="stage-title">Send</h3>
+                    <p class="stage-text">The files you already have, exactly as they are. No cleanup first.</p>
+                    <div class="stage-io">IN &middot; <b>Revit, IFC, STEP, FBX, OBJ</b></div>
+                </li>
+                <li class="stage">
+                    <div class="stage-num">STEP 02</div>
+                    <h3 class="stage-title">Optimise</h3>
+                    <p class="stage-text">
+                        We cut the geometry down to what a headset can hold at walking pace, keeping the
+                        silhouettes intact.
+                    </p>
+                    <div class="stage-io">e.g. <b>37M &rarr; 4M polygons</b>, 90 fps</div>
+                </li>
+                <li class="stage">
+                    <div class="stage-num">STEP 03</div>
+                    <h3 class="stage-title">Craft</h3>
+                    <p class="stage-text">
+                        Materials, lighting and detail, by hand. This is what makes it look like the real
+                        thing rather than a model of it.
+                    </p>
+                    <div class="stage-io">OUT &middot; <b>finished materials, lighting states</b></div>
+                </li>
+                <li class="stage">
+                    <div class="stage-num">STEP 04</div>
+                    <h3 class="stage-title">Experience</h3>
+                    <p class="stage-text">Walked on foot, at full scale, on Apple Vision Pro.</p>
+                    <div class="stage-io">OUT &middot; <b>Vision Pro</b>, 1:1</div>
+                </li>
+            </ol>
+
+            <p class="pipeline-note">
+                A full space takes <b>days to weeks</b>, depending on complexity. Thirty minutes on a call
+                is enough to scope it.
+            </p>
+            <p class="case-more"><a href="/articles/bim-to-vision-pro-optimisation/">How an airport went from 37M polygons to 90 fps <span aria-hidden="true">&rarr;</span></a></p>
+        </section>
+
         <!-- Studio -->
         <section class="section" id="studio">
             <div class="section-header section-header--tight">
@@ -553,7 +617,7 @@
                 <div class="appcard-body">
                     <h3>Both are in one free app</h3>
                     <p>
-                        <strong>Journey of Leaves</strong> and <strong>The Digital Showroom</strong>
+                        Rock &amp; Soar's <strong>Journey of Leaves</strong> and <strong>The Digital Showroom</strong>
                         both live inside AlternateXR on Apple Vision&nbsp;Pro.
                     </p>
                     <a class="appstore-badge" href="https://apps.apple.com/gb/app/alternatexr/id6792300997"
@@ -645,7 +709,7 @@
         </div>
     </footer>
 
-    <script src="assets/site.js?v=202612141200" defer></script>
+    <script src="assets/site.js?v=202612141400" defer></script>
 </body>
 
 </html>
